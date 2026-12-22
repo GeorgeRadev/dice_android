@@ -16,7 +16,7 @@ public class MainView extends View {
     public MainView(Context context) {
         super(context);
         square = new Paint();
-        square.setColor(Color.rgb(0x3D, 0x84, 0xDC));
+        square.setColor(Color.GRAY);
 
         circle = new Paint();
         circle.setColor(Color.WHITE);
